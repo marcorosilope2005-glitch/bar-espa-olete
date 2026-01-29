@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Bar Paco — Cocina Española Tradicional</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --primary: #c65a1e;
+    --dark: #1b120c;
+    --light: #f5eee6;
+    --card: rgba(0,0,0,0.5);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--dark);
+    color: var(--light);
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* HERO */
+.hero {
+    min-height: 90vh;
+    background: 
+        linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+        url("https://images.unsplash.com/1555992336-03a23c7b20a7?auto=format&fit=crop&w=1600&q=80");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px;
+}
+
+.hero img {
+    width: 140px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 4rem;
+    color: var(--primary);
+}
+
+.hero p {
+    max-width: 600px;
+    margin: 20px auto;
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+/* SECTIONS */
+section {
+    padding: 80px 10%;
+}
+
+.title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8rem;
+    color: var(--primary);
+    margin-bottom: 30px;
+}
+
+/* INFO CARD */
+.card {
+    background-color: var(--card);
+    padding: 30px;
+    border-radius: 15px;
+    line-height: 1.7;
+}
+
+/* PLATOS */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.plato {
+    border-radius: 15px;
+    overflow: hidden;
+    position: relative;
+}
+
+.plato img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.plato:hover img {
+    transform: scale(1.1);
+}
+
+.plato span {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 20px;
+    background: linear-gradient(transparent, rgba(0,0,0,0.9));
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+}
+
+/* MENU */
+.menu-img {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 0 40px rgba(0,0,0,0.7);
+}
+
+/* CONTACT */
+.contact p {
+    margin: 10px 0;
+}
+
+/* MAP */
+iframe {
+    width: 100%;
+    height: 350px;
+    border: none;
+    border-radius: 15px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #120b07;
+    padding: 40px;
+    text-align: center;
+    color: #aaa;
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    background-color: var(--primary);
+    color: white;
+    padding: 15px 35px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #ff7b2c;
+}
+
+/* MOBILE */
+@media(max-width: 700px) {
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+    <div>
+        <img src="logo.png" alt="Logo Bar Paco">
+        <h1>Bar Paco</h1>
+        <p>
+            Cocina española de toda la vida en un espacio de ladrillo, vino y tradición.
+            Un lugar donde cada tapa cuenta una historia y cada mesa se siente como en casa.
+        </p>
+        <a class="btn" href="#menu">Ver Menú</a>
+    </div>
+</div>
+
+<!-- HISTORIA -->
+<section>
+    <h2 class="title">Nuestra Historia</h2>
+    <div class="card">
+        <p>
+            Bar Paco nació en los años 80 como una pequeña taberna de barrio donde Paco servía vino, pan y tapas hechas por su familia.
+            Con los años, el local se convirtió en un punto de encuentro para generaciones enteras que buscaban sabor auténtico y trato cercano.
+        </p>
+        <p>
+            Hoy seguimos cocinando con los mismos valores: ingredientes frescos, recetas heredadas y el respeto por la gastronomía española tradicional.
+        </p>
+    </div>
+</section>
+
+<!-- PLATOS -->
+<section>
+    <h2 class="title">Platos Destacados</h2>
+
+    <div class="grid">
+        <div class="plato">
+            <img src="plato1.jpg" alt="Plato 1">
+            <span>Patatas Bravas Caseras</span>
+        </div>
+
+        <div class="plato">
+            <img src="plato2.jpg" alt="Plato 2">
+            <span>Paella Tradicional</span>
+        </div>
+
+        <div class="plato">
+            <img src="plato3.jpg" alt="Plato 3">
+            <span>Jamón Ibérico de Bellota</span>
+        </div>
+    </div>
+</section>
+
+<!-- MENU -->
+<section id="menu">
+    <h2 class="title">Nuestro Menú</h2>
+    <div class="card">
+        <p>Explora nuestra carta completa. Puedes hacer zoom en la imagen.</p>
+        <br>
+        <img src="menu.jpg" alt="Menú Bar Paco" class="menu-img">
+    </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="contact">
+    <h2 class="title">Contacto</h2>
+
+    <div class="card">
+        <p>📞 Teléfono: +34 912 345 678</p>
+        <p>📍 Dirección: Calle de la Tradición, 12, Madrid</p>
+        <p>🕒 Horario: 12:00 - 00:00 (Martes a Domingo)</p>
+
+        <a class="btn" href="https://wa.me/34912345678" target="_blank">
+            Reservar por WhatsApp
+        </a>
+
+        <br><br>
+
+        <iframe 
+            src="https://www.google.com/maps?q=Calle+de+la+Tradicion+12+Madrid&output=embed">
+        </iframe>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Bar Paco — Tradición, Brasas y Buen Vino</p>
+</footer>
+
+</body>
+</html>
